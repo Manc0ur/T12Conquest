@@ -1,0 +1,3850 @@
+{
+    "Portal_Dynamic": [
+        {
+            "name": "CombatArea",
+            "CombatVolume": "CombatArea/CombatVolume",
+            "type": "CombatArea",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": -85.6095,
+                "y": 287.693,
+                "z": 253.579
+            },
+            "id": "CombatArea",
+            "linked": [
+                "CombatVolume"
+            ]
+        },
+        {
+            "name": "CombatVolume",
+            "type": "PolygonVolume",
+            "id": "CombatArea/CombatVolume",
+            "height": 400,
+            "points": [
+                {
+                    "x": -401.1985,
+                    "y": 242.0994,
+                    "z": -226.8324
+                },
+                {
+                    "x": -454.5825,
+                    "y": 242.0994,
+                    "z": -140.0034
+                },
+                {
+                    "x": -476.4505,
+                    "y": 242.0994,
+                    "z": 2.1386
+                },
+                {
+                    "x": -475.1635,
+                    "y": 242.0994,
+                    "z": 146.2106
+                },
+                {
+                    "x": -400.2075,
+                    "y": 242.0994,
+                    "z": 277.1188
+                },
+                {
+                    "x": -335.8895,
+                    "y": 242.0994,
+                    "z": 373.5956
+                },
+                {
+                    "x": -185.2725,
+                    "y": 242.0994,
+                    "z": 523.2216
+                },
+                {
+                    "x": 29.7515,
+                    "y": 242.0994,
+                    "z": 630.2056
+                },
+                {
+                    "x": 350.2365,
+                    "y": 242.0994,
+                    "z": 625.8236
+                },
+                {
+                    "x": 656.3245,
+                    "y": 242.0994,
+                    "z": 615.1826
+                },
+                {
+                    "x": 806.5515,
+                    "y": 242.0994,
+                    "z": 449.3066
+                },
+                {
+                    "x": 893.5585,
+                    "y": 242.0994,
+                    "z": 285.3085
+                },
+                {
+                    "x": 839.1015,
+                    "y": 242.0994,
+                    "z": 85.6316
+                },
+                {
+                    "x": 657.3675,
+                    "y": 242.0994,
+                    "z": -57.8264
+                },
+                {
+                    "x": 386.0525,
+                    "y": 242.0994,
+                    "z": -247.4144
+                },
+                {
+                    "x": 177.6625,
+                    "y": 242.0994,
+                    "z": -347.1074
+                },
+                {
+                    "x": -35.873,
+                    "y": 242.0994,
+                    "z": -357.3984
+                },
+                {
+                    "x": -174.7995,
+                    "y": 242.0994,
+                    "z": -371.5474
+                },
+                {
+                    "x": -316.2985,
+                    "y": 242.0994,
+                    "z": -322.6664
+                }
+            ]
+        },
+        {
+            "name": "DeployCam",
+            "type": "DeployCam",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 0.101056,
+                "z": -0.994881
+            },
+            "front": {
+                "x": 0,
+                "y": 0.994881,
+                "z": 0.101056
+            },
+            "position": {
+                "x": 22.219,
+                "y": 921.564,
+                "z": 86.9254
+            },
+            "id": "Camera3D/DeployCam"
+        },
+        {
+            "name": "TEAM_1_HQ",
+            "AltTeam": "TeamNeutral",
+            "ObjId": 1,
+            "InfantrySpawns": [
+                "HQs/TEAM_1_HQ/SpawnPoint_1_1",
+                "HQs/TEAM_1_HQ/SpawnPoint_1_2",
+                "HQs/TEAM_1_HQ/SpawnPoint_1_3",
+                "HQs/TEAM_1_HQ/SpawnPoint_1_4"
+            ],
+            "HQArea": "HQs/TEAM_1_HQ/HQ_Team1",
+            "type": "HQ_PlayerSpawner",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 446.695,
+                "y": 310.5794,
+                "z": 195.62
+            },
+            "id": "HQs/TEAM_1_HQ",
+            "linked": [
+                "HQArea",
+                "InfantrySpawns"
+            ]
+        },
+        {
+            "name": "HQ_Team1",
+            "color": [
+                0,
+                0.530803,
+                0.988189,
+                0.42
+            ],
+            "type": "PolygonVolume",
+            "id": "HQs/TEAM_1_HQ/HQ_Team1",
+            "height": 100,
+            "points": [
+                {
+                    "x": 500.899614,
+                    "y": 284.203,
+                    "z": 147.7445
+                },
+                {
+                    "x": 377.871914,
+                    "y": 284.203,
+                    "z": 78.1454
+                },
+                {
+                    "x": 365.065214,
+                    "y": 284.203,
+                    "z": 106.3314
+                },
+                {
+                    "x": 365.260414,
+                    "y": 284.203,
+                    "z": 143.865
+                },
+                {
+                    "x": 349.491614,
+                    "y": 284.203,
+                    "z": 177.1678
+                },
+                {
+                    "x": 304.134514,
+                    "y": 284.203,
+                    "z": 220.04506
+                },
+                {
+                    "x": 291.136514,
+                    "y": 284.203,
+                    "z": 290.8122
+                },
+                {
+                    "x": 373.180614,
+                    "y": 284.203,
+                    "z": 252.6101
+                },
+                {
+                    "x": 432.879414,
+                    "y": 284.203,
+                    "z": 272.5844
+                },
+                {
+                    "x": 541.279814,
+                    "y": 284.203,
+                    "z": 224.3317
+                }
+            ]
+        },
+        {
+            "name": "SpawnPoint_1_1",
+            "type": "SpawnPoint",
+            "right": {
+                "x": -0.876164,
+                "y": 0,
+                "z": 0.482014
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.482014,
+                "y": 0,
+                "z": -0.876164
+            },
+            "position": {
+                "x": 465.059,
+                "y": 310.017022,
+                "z": 228.365
+            },
+            "id": "HQs/TEAM_1_HQ/SpawnPoint_1_1"
+        },
+        {
+            "name": "SpawnPoint_1_2",
+            "type": "SpawnPoint",
+            "right": {
+                "x": 0.415423,
+                "y": 0,
+                "z": 0.909628
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.909628,
+                "y": 0,
+                "z": 0.415423
+            },
+            "position": {
+                "x": 458.191,
+                "y": 310.474481,
+                "z": 176.4139
+            },
+            "id": "HQs/TEAM_1_HQ/SpawnPoint_1_2"
+        },
+        {
+            "name": "SpawnPoint_1_3",
+            "type": "SpawnPoint",
+            "right": {
+                "x": -0.656928,
+                "y": 0,
+                "z": -0.753953
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0.753953,
+                "y": 0,
+                "z": -0.656928
+            },
+            "position": {
+                "x": 423.823,
+                "y": 310.037225,
+                "z": 221.0321
+            },
+            "id": "HQs/TEAM_1_HQ/SpawnPoint_1_3"
+        },
+        {
+            "name": "SpawnPoint_1_4",
+            "type": "SpawnPoint",
+            "right": {
+                "x": 0.336815,
+                "y": 0,
+                "z": 0.94157
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.94157,
+                "y": 0,
+                "z": 0.336815
+            },
+            "position": {
+                "x": 470.4744,
+                "y": 310.105462,
+                "z": 192.8301
+            },
+            "id": "HQs/TEAM_1_HQ/SpawnPoint_1_4"
+        },
+        {
+            "name": "TEAM_2_HQ",
+            "Team": "Team2",
+            "AltTeam": "TeamNeutral",
+            "ObjId": 2,
+            "InfantrySpawns": [
+                "HQs/TEAM_2_HQ/SpawnPoint_2_1",
+                "HQs/TEAM_2_HQ/SpawnPoint_2_2",
+                "HQs/TEAM_2_HQ/SpawnPoint_2_3",
+                "HQs/TEAM_2_HQ/SpawnPoint_2_4"
+            ],
+            "HQArea": "HQs/TEAM_2_HQ/HQ_Team2",
+            "type": "HQ_PlayerSpawner",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": -153.041,
+                "y": 322.4114,
+                "z": 29.8815
+            },
+            "id": "HQs/TEAM_2_HQ",
+            "linked": [
+                "HQArea",
+                "InfantrySpawns"
+            ]
+        },
+        {
+            "name": "HQ_Team2",
+            "color": [
+                0.948772,
+                0.227811,
+                0,
+                0.42
+            ],
+            "type": "PolygonVolume",
+            "id": "HQs/TEAM_2_HQ/HQ_Team2",
+            "height": 70,
+            "points": [
+                {
+                    "x": -199.415301,
+                    "y": 316.98119,
+                    "z": -19.1245
+                },
+                {
+                    "x": -205.91529,
+                    "y": 316.98119,
+                    "z": 32.7331
+                },
+                {
+                    "x": -203.95488,
+                    "y": 316.98119,
+                    "z": 82.1352
+                },
+                {
+                    "x": -183.5667,
+                    "y": 316.98119,
+                    "z": 123.1076
+                },
+                {
+                    "x": -149.3455,
+                    "y": 316.98119,
+                    "z": 158.7887
+                },
+                {
+                    "x": -103.9065,
+                    "y": 316.98119,
+                    "z": 93.3638
+                },
+                {
+                    "x": -47.1997,
+                    "y": 316.98119,
+                    "z": 3.1801
+                },
+                {
+                    "x": -9.8877,
+                    "y": 316.98119,
+                    "z": -49.8745
+                },
+                {
+                    "x": -66.0927,
+                    "y": 316.98119,
+                    "z": -50.6805
+                },
+                {
+                    "x": -124.9046,
+                    "y": 316.98119,
+                    "z": -43.8185
+                },
+                {
+                    "x": -172.5424,
+                    "y": 316.98119,
+                    "z": -49.8965
+                }
+            ]
+        },
+        {
+            "name": "SpawnPoint_2_1",
+            "type": "SpawnPoint",
+            "right": {
+                "x": 0.0742815,
+                "y": 0,
+                "z": 0.997238
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.997238,
+                "y": 0,
+                "z": 0.0742815
+            },
+            "position": {
+                "x": -128.7394,
+                "y": 323.319298,
+                "z": -16.8791
+            },
+            "id": "HQs/TEAM_2_HQ/SpawnPoint_2_1"
+        },
+        {
+            "name": "SpawnPoint_2_2",
+            "type": "SpawnPoint",
+            "right": {
+                "x": -0.272213,
+                "y": 0,
+                "z": 0.962237
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.962237,
+                "y": 0,
+                "z": -0.272213
+            },
+            "position": {
+                "x": -145.05045,
+                "y": 322.091881,
+                "z": 47.1951
+            },
+            "id": "HQs/TEAM_2_HQ/SpawnPoint_2_2"
+        },
+        {
+            "name": "SpawnPoint_2_3",
+            "type": "SpawnPoint",
+            "right": {
+                "x": -0.894965,
+                "y": 0,
+                "z": 0.446135
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.446135,
+                "y": 0,
+                "z": -0.894965
+            },
+            "position": {
+                "x": -148.12565,
+                "y": 322.4716112,
+                "z": 26.37445
+            },
+            "id": "HQs/TEAM_2_HQ/SpawnPoint_2_3"
+        },
+        {
+            "name": "SpawnPoint_2_4",
+            "type": "SpawnPoint",
+            "right": {
+                "x": 0.986575,
+                "y": 0,
+                "z": 0.163309
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.163309,
+                "y": 0,
+                "z": 0.986575
+            },
+            "position": {
+                "x": -148.83913,
+                "y": 323.61187,
+                "z": -10.9421
+            },
+            "id": "HQs/TEAM_2_HQ/SpawnPoint_2_4"
+        },
+        {
+            "name": "AreaTrigger - Team 1 Spawn Protection",
+            "ObjId": 1100,
+            "Area": "HQs/TEAM_1_HQ/HQ_Team1",
+            "type": "AreaTrigger",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 128.076,
+                "y": 453.34,
+                "z": 88.9863
+            },
+            "id": "Area Triggers/AreaTrigger - Team 1 Spawn Protection",
+            "linked": [
+                "Area"
+            ]
+        },
+        {
+            "name": "AreaTrigger - Team 2 Spawn Protection",
+            "ObjId": 1200,
+            "Area": "HQs/TEAM_2_HQ/HQ_Team2",
+            "type": "AreaTrigger",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 128.076,
+                "y": 453.34,
+                "z": 88.9863
+            },
+            "id": "Area Triggers/AreaTrigger - Team 2 Spawn Protection",
+            "linked": [
+                "Area"
+            ]
+        },
+        {
+            "name": "AreaTrigger - Combat Area",
+            "ObjId": 1400,
+            "Area": "Area Triggers/AreaTrigger - Combat Area/Infantry Area",
+            "type": "AreaTrigger",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 113.121,
+                "y": 444.103,
+                "z": 69.9086
+            },
+            "id": "Area Triggers/AreaTrigger - Combat Area",
+            "linked": [
+                "Area"
+            ]
+        },
+        {
+            "name": "Infantry Area",
+            "type": "PolygonVolume",
+            "id": "Area Triggers/AreaTrigger - Combat Area/Infantry Area",
+            "height": 100,
+            "points": [
+                {
+                    "x": -149.4905,
+                    "y": 281.741,
+                    "z": 158.7269
+                },
+                {
+                    "x": -99.1865,
+                    "y": 281.741,
+                    "z": 210.92
+                },
+                {
+                    "x": -21.8502,
+                    "y": 281.741,
+                    "z": 267.001
+                },
+                {
+                    "x": 60.0951,
+                    "y": 281.741,
+                    "z": 301.828
+                },
+                {
+                    "x": 132.0534,
+                    "y": 281.741,
+                    "z": 309.767
+                },
+                {
+                    "x": 229.0825,
+                    "y": 281.741,
+                    "z": 303.349
+                },
+                {
+                    "x": 291.2755,
+                    "y": 281.741,
+                    "z": 290.722
+                },
+                {
+                    "x": 304.1795,
+                    "y": 281.741,
+                    "z": 220.0662
+                },
+                {
+                    "x": 349.5725,
+                    "y": 281.741,
+                    "z": 177.2072
+                },
+                {
+                    "x": 365.4325,
+                    "y": 281.741,
+                    "z": 143.92016
+                },
+                {
+                    "x": 365.3155,
+                    "y": 281.741,
+                    "z": 106.3514
+                },
+                {
+                    "x": 377.8865,
+                    "y": 281.741,
+                    "z": 78.1807
+                },
+                {
+                    "x": 350.35545,
+                    "y": 281.741,
+                    "z": 73.18956
+                },
+                {
+                    "x": 329.2045,
+                    "y": 281.741,
+                    "z": 58.26951
+                },
+                {
+                    "x": 318.20238,
+                    "y": 281.741,
+                    "z": 12.51119
+                },
+                {
+                    "x": 297.13129,
+                    "y": 281.741,
+                    "z": -11.80847
+                },
+                {
+                    "x": 247.27603,
+                    "y": 281.741,
+                    "z": -20.05192
+                },
+                {
+                    "x": 208.31795,
+                    "y": 281.741,
+                    "z": -31.32456
+                },
+                {
+                    "x": 179.91968,
+                    "y": 281.741,
+                    "z": -46.78483
+                },
+                {
+                    "x": 109.208824,
+                    "y": 281.741,
+                    "z": -92.14532
+                },
+                {
+                    "x": 66.108551,
+                    "y": 281.741,
+                    "z": -108.87074
+                },
+                {
+                    "x": 19.573637,
+                    "y": 281.741,
+                    "z": -85.88615
+                },
+                {
+                    "x": -10.0495,
+                    "y": 281.741,
+                    "z": -49.88
+                },
+                {
+                    "x": -46.7879,
+                    "y": 281.741,
+                    "z": 1.773
+                },
+                {
+                    "x": -68.9405,
+                    "y": 281.741,
+                    "z": 37.459
+                },
+                {
+                    "x": -104.6355,
+                    "y": 281.741,
+                    "z": 92.9561
+                }
+            ]
+        },
+        {
+            "name": "Sector - Combat area and Objectives",
+            "CapturePoints": [
+                "Objectives/CapturePointA",
+                "Objectives/CapturePointB",
+                "Objectives/CapturePointC",
+                "Objectives/CapturePointD"
+            ],
+            "SectorArea": "Area Triggers/AreaTrigger - Combat Area/Infantry Area",
+            "type": "Sector",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 103.577,
+                "y": 442.058,
+                "z": 73.5485
+            },
+            "id": "Sector - Combat area and Objectives",
+            "linked": [
+                "SectorArea",
+                "CapturePoints"
+            ]
+        },
+        {
+            "name": "Sector - Draw Team1",
+            "SectorArea": "HQs/TEAM_1_HQ/HQ_Team1",
+            "type": "Sector",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 100.208,
+                "y": 443.631,
+                "z": 70.2174
+            },
+            "id": "Sector - Draw Team1",
+            "linked": [
+                "SectorArea"
+            ]
+        },
+        {
+            "name": "Sector - Draw Team2",
+            "ObjId": 3,
+            "SectorArea": "HQs/TEAM_2_HQ/HQ_Team2",
+            "type": "Sector",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 100.208,
+                "y": 443.631,
+                "z": 70.2174
+            },
+            "id": "Sector - Draw Team2",
+            "linked": [
+                "SectorArea"
+            ]
+        },
+        {
+            "name": "Sector - Draw Air Space",
+            "ObjId": 4,
+            "SectorArea": "CombatArea/CombatVolume",
+            "type": "Sector",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 100.208,
+                "y": 443.631,
+                "z": 70.2174
+            },
+            "id": "Sector - Draw Air Space",
+            "linked": [
+                "SectorArea"
+            ]
+        },
+        {
+            "name": "CapturePointA",
+            "ObjId": 200,
+            "InfantrySpawnPoints_Team1": [
+                "Objectives/CapturePointA/Spawners/Team1/SpawnPoint",
+                "Objectives/CapturePointA/Spawners/Team1/SpawnPoint2",
+                "Objectives/CapturePointA/Spawners/Team1/SpawnPoint3",
+                "Objectives/CapturePointA/Spawners/Team1/SpawnPoint4"
+            ],
+            "InfantrySpawnPoints_Team2": [
+                "Objectives/CapturePointA/Spawners/Team2/SpawnPoint4",
+                "Objectives/CapturePointA/Spawners/Team2/SpawnPoint5",
+                "Objectives/CapturePointA/Spawners/Team2/SpawnPoint6",
+                "Objectives/CapturePointA/Spawners/Team2/SpawnPoint7"
+            ],
+            "CaptureArea": "Objectives/CapturePointA/PolygonVolumeA",
+            "type": "CapturePoint",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": -0.138551,
+                "y": 319.5975,
+                "z": 83.0849
+            },
+            "id": "Objectives/CapturePointA",
+            "linked": [
+                "CaptureArea",
+                "InfantrySpawnPoints_Team1",
+                "InfantrySpawnPoints_Team2"
+            ]
+        },
+        {
+            "name": "PolygonVolumeA",
+            "type": "PolygonVolume",
+            "metadata/_custom_type_script": "uid://ck5uniw0pl6u8",
+            "color": [
+                0,
+                0.6,
+                0.7,
+                0.42
+            ],
+            "id": "Objectives/CapturePointA/PolygonVolumeA",
+            "height": 15,
+            "points": [
+                {
+                    "x": -10.783151,
+                    "y": 315.20218,
+                    "z": 70.2826
+                },
+                {
+                    "x": -24.539251,
+                    "y": 315.20218,
+                    "z": 96.3062
+                },
+                {
+                    "x": -13.673751,
+                    "y": 315.20218,
+                    "z": 102.10602
+                },
+                {
+                    "x": -16.054651,
+                    "y": 315.20218,
+                    "z": 107.27028
+                },
+                {
+                    "x": 4.400449,
+                    "y": 315.20218,
+                    "z": 118.2386
+                },
+                {
+                    "x": 16.491099,
+                    "y": 315.20218,
+                    "z": 93.2143
+                },
+                {
+                    "x": 27.964419,
+                    "y": 315.20218,
+                    "z": 71.913
+                },
+                {
+                    "x": 22.156999,
+                    "y": 315.20218,
+                    "z": 67.5738
+                },
+                {
+                    "x": -1.927551,
+                    "y": 315.20218,
+                    "z": 54.6607
+                }
+            ]
+        },
+        {
+            "name": "SpawnPoint",
+            "type": "SpawnPoint",
+            "right": {
+                "x": 0.0954291,
+                "y": 0,
+                "z": 0.995436
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.995436,
+                "y": 0,
+                "z": 0.0954291
+            },
+            "position": {
+                "x": 47.752249,
+                "y": 319.083373,
+                "z": 97.9847
+            },
+            "id": "Objectives/CapturePointA/Spawners/Team1/SpawnPoint"
+        },
+        {
+            "name": "SpawnPoint2",
+            "type": "SpawnPoint",
+            "right": {
+                "x": 0.321868,
+                "y": 0,
+                "z": 0.946784
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.946784,
+                "y": 0,
+                "z": 0.321868
+            },
+            "position": {
+                "x": 12.735739,
+                "y": 314.24307,
+                "z": 151.6533
+            },
+            "id": "Objectives/CapturePointA/Spawners/Team1/SpawnPoint2"
+        },
+        {
+            "name": "SpawnPoint3",
+            "type": "SpawnPoint",
+            "right": {
+                "x": -0.986312,
+                "y": 0,
+                "z": -0.164892
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0.164892,
+                "y": 0,
+                "z": -0.986312
+            },
+            "position": {
+                "x": -18.530851,
+                "y": 315.69244,
+                "z": 131.7839
+            },
+            "id": "Objectives/CapturePointA/Spawners/Team1/SpawnPoint3"
+        },
+        {
+            "name": "SpawnPoint4",
+            "type": "SpawnPoint",
+            "right": {
+                "x": 0.954361,
+                "y": 0,
+                "z": 0.298657
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.298657,
+                "y": 0,
+                "z": 0.954361
+            },
+            "position": {
+                "x": 18.762939,
+                "y": 321.2821,
+                "z": 36.9617
+            },
+            "id": "Objectives/CapturePointA/Spawners/Team1/SpawnPoint4"
+        },
+        {
+            "name": "SpawnPoint4",
+            "type": "SpawnPoint",
+            "right": {
+                "x": 0.556354,
+                "y": 0,
+                "z": -0.830945
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0.830945,
+                "y": 0,
+                "z": 0.556354
+            },
+            "position": {
+                "x": -55.456551,
+                "y": 319.81491,
+                "z": 65.7043
+            },
+            "id": "Objectives/CapturePointA/Spawners/Team2/SpawnPoint4"
+        },
+        {
+            "name": "SpawnPoint5",
+            "type": "SpawnPoint",
+            "right": {
+                "x": 0.955551,
+                "y": 0,
+                "z": 0.294824
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.294824,
+                "y": 0,
+                "z": 0.955551
+            },
+            "position": {
+                "x": -31.994251,
+                "y": 323.45068,
+                "z": 55.2381
+            },
+            "id": "Objectives/CapturePointA/Spawners/Team2/SpawnPoint5"
+        },
+        {
+            "name": "SpawnPoint6",
+            "type": "SpawnPoint",
+            "right": {
+                "x": 0.866531,
+                "y": 0,
+                "z": 0.499123
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.499123,
+                "y": 0,
+                "z": 0.866531
+            },
+            "position": {
+                "x": -11.842951,
+                "y": 323.35385,
+                "z": 34.9059
+            },
+            "id": "Objectives/CapturePointA/Spawners/Team2/SpawnPoint6"
+        },
+        {
+            "name": "SpawnPoint7",
+            "type": "SpawnPoint",
+            "right": {
+                "x": 0.601927,
+                "y": 0,
+                "z": -0.798551
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0.798551,
+                "y": 0,
+                "z": 0.601927
+            },
+            "position": {
+                "x": 16.49273,
+                "y": 322.20853,
+                "z": 31.3464
+            },
+            "id": "Objectives/CapturePointA/Spawners/Team2/SpawnPoint7"
+        },
+        {
+            "name": "CapturePointB",
+            "ObjId": 201,
+            "InfantrySpawnPoints_Team1": [
+                "Objectives/CapturePointB/Spawners/Team1/SpawnPoint",
+                "Objectives/CapturePointB/Spawners/Team1/SpawnPoint2",
+                "Objectives/CapturePointB/Spawners/Team1/SpawnPoint3",
+                "Objectives/CapturePointB/Spawners/Team1/SpawnPoint4"
+            ],
+            "InfantrySpawnPoints_Team2": [
+                "Objectives/CapturePointB/Spawners/Team2/SpawnPoint4",
+                "Objectives/CapturePointB/Spawners/Team2/SpawnPoint5",
+                "Objectives/CapturePointB/Spawners/Team2/SpawnPoint6",
+                "Objectives/CapturePointB/Spawners/Team2/SpawnPoint7"
+            ],
+            "CaptureArea": "Objectives/CapturePointB/PolygonVolumeB",
+            "type": "CapturePoint",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 149.991,
+                "y": 310.0343,
+                "z": 94.0458
+            },
+            "id": "Objectives/CapturePointB",
+            "linked": [
+                "CaptureArea",
+                "InfantrySpawnPoints_Team1",
+                "InfantrySpawnPoints_Team2"
+            ]
+        },
+        {
+            "name": "PolygonVolumeB",
+            "type": "PolygonVolume",
+            "metadata/_custom_type_script": "uid://ck5uniw0pl6u8",
+            "color": [
+                0,
+                0.6,
+                0.7,
+                0.42
+            ],
+            "id": "Objectives/CapturePointB/PolygonVolumeB",
+            "height": 15,
+            "points": [
+                {
+                    "x": 129.1203,
+                    "y": 306.80362,
+                    "z": 105.2079
+                },
+                {
+                    "x": 141.12641,
+                    "y": 306.80362,
+                    "z": 114.7179
+                },
+                {
+                    "x": 145.20198,
+                    "y": 306.80362,
+                    "z": 117.1599
+                },
+                {
+                    "x": 148.38022,
+                    "y": 306.80362,
+                    "z": 112.3681
+                },
+                {
+                    "x": 156.86858,
+                    "y": 306.80362,
+                    "z": 117.7163
+                },
+                {
+                    "x": 170.3207,
+                    "y": 306.80362,
+                    "z": 96.24302
+                },
+                {
+                    "x": 143.4439,
+                    "y": 306.80362,
+                    "z": 78.7309
+                },
+                {
+                    "x": 137.7256,
+                    "y": 306.80362,
+                    "z": 87.56664
+                },
+                {
+                    "x": 127.2558,
+                    "y": 306.80362,
+                    "z": 98.68486
+                },
+                {
+                    "x": 124.9178,
+                    "y": 306.80362,
+                    "z": 102.40571
+                }
+            ]
+        },
+        {
+            "name": "SpawnPoint",
+            "type": "SpawnPoint",
+            "right": {
+                "x": 0.928083,
+                "y": 0,
+                "z": 0.372372
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.372372,
+                "y": 0,
+                "z": 0.928083
+            },
+            "position": {
+                "x": 193.6235,
+                "y": 311.92581,
+                "z": 119.3239
+            },
+            "id": "Objectives/CapturePointB/Spawners/Team1/SpawnPoint"
+        },
+        {
+            "name": "SpawnPoint2",
+            "type": "SpawnPoint",
+            "right": {
+                "x": -0.951089,
+                "y": 0,
+                "z": -0.308917
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0.308917,
+                "y": 0,
+                "z": -0.951089
+            },
+            "position": {
+                "x": 149.829867,
+                "y": 310.0110151,
+                "z": 127.3324
+            },
+            "id": "Objectives/CapturePointB/Spawners/Team1/SpawnPoint2"
+        },
+        {
+            "name": "SpawnPoint3",
+            "type": "SpawnPoint",
+            "right": {
+                "x": -0.919965,
+                "y": 0,
+                "z": 0.392
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.392,
+                "y": 0,
+                "z": -0.919965
+            },
+            "position": {
+                "x": 189.5983,
+                "y": 313.75253,
+                "z": 103.58817
+            },
+            "id": "Objectives/CapturePointB/Spawners/Team1/SpawnPoint3"
+        },
+        {
+            "name": "SpawnPoint4",
+            "type": "SpawnPoint",
+            "right": {
+                "x": 0.878659,
+                "y": 0,
+                "z": 0.47745
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.47745,
+                "y": 0,
+                "z": 0.878659
+            },
+            "position": {
+                "x": 190.4986,
+                "y": 314.35513,
+                "z": 87.0643
+            },
+            "id": "Objectives/CapturePointB/Spawners/Team1/SpawnPoint4"
+        },
+        {
+            "name": "SpawnPoint4",
+            "type": "SpawnPoint",
+            "right": {
+                "x": -0.129522,
+                "y": 0,
+                "z": -0.991576
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0.991576,
+                "y": 0,
+                "z": -0.129522
+            },
+            "position": {
+                "x": 101.9885,
+                "y": 313.84372,
+                "z": 109.911
+            },
+            "id": "Objectives/CapturePointB/Spawners/Team2/SpawnPoint4"
+        },
+        {
+            "name": "SpawnPoint5",
+            "type": "SpawnPoint",
+            "right": {
+                "x": 0.998636,
+                "y": 0,
+                "z": 0.0522138
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.0522138,
+                "y": 0,
+                "z": 0.998636
+            },
+            "position": {
+                "x": 101.7301,
+                "y": 313.81305,
+                "z": 62.8795
+            },
+            "id": "Objectives/CapturePointB/Spawners/Team2/SpawnPoint5"
+        },
+        {
+            "name": "SpawnPoint6",
+            "type": "SpawnPoint",
+            "right": {
+                "x": -0.132585,
+                "y": 0,
+                "z": -0.991172
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0.991172,
+                "y": 0,
+                "z": -0.132585
+            },
+            "position": {
+                "x": 118.2412,
+                "y": 313.93555,
+                "z": 57.5213
+            },
+            "id": "Objectives/CapturePointB/Spawners/Team2/SpawnPoint6"
+        },
+        {
+            "name": "SpawnPoint7",
+            "type": "SpawnPoint",
+            "right": {
+                "x": 0.857589,
+                "y": 0,
+                "z": 0.514335
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.514335,
+                "y": 0,
+                "z": 0.857589
+            },
+            "position": {
+                "x": 142.5561,
+                "y": 314.44967,
+                "z": 56.3054
+            },
+            "id": "Objectives/CapturePointB/Spawners/Team2/SpawnPoint7"
+        },
+        {
+            "name": "CapturePointC",
+            "ObjId": 202,
+            "InfantrySpawnPoints_Team1": [
+                "Objectives/CapturePointC/Spawners/Team1/SpawnPoint",
+                "Objectives/CapturePointC/Spawners/Team1/SpawnPoint2",
+                "Objectives/CapturePointC/Spawners/Team1/SpawnPoint3",
+                "Objectives/CapturePointC/Spawners/Team1/SpawnPoint4"
+            ],
+            "InfantrySpawnPoints_Team2": [
+                "Objectives/CapturePointC/Spawners/Team2/SpawnPoint4",
+                "Objectives/CapturePointC/Spawners/Team2/SpawnPoint5",
+                "Objectives/CapturePointC/Spawners/Team2/SpawnPoint6",
+                "Objectives/CapturePointC/Spawners/Team2/SpawnPoint7"
+            ],
+            "CaptureArea": "Objectives/CapturePointC/PolygonVolumeC",
+            "type": "CapturePoint",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 107.925,
+                "y": 306.9532,
+                "z": 185.908
+            },
+            "id": "Objectives/CapturePointC",
+            "linked": [
+                "CaptureArea",
+                "InfantrySpawnPoints_Team1",
+                "InfantrySpawnPoints_Team2"
+            ]
+        },
+        {
+            "name": "PolygonVolumeC",
+            "type": "PolygonVolume",
+            "metadata/_custom_type_script": "uid://ck5uniw0pl6u8",
+            "color": [
+                0,
+                0.6,
+                0.7,
+                0.42
+            ],
+            "id": "Objectives/CapturePointC/PolygonVolumeC",
+            "height": 20,
+            "points": [
+                {
+                    "x": 102.25267,
+                    "y": 303.72252,
+                    "z": 209.0318
+                },
+                {
+                    "x": 104.46631,
+                    "y": 303.72252,
+                    "z": 207.6915
+                },
+                {
+                    "x": 105.92469,
+                    "y": 303.72252,
+                    "z": 205.6408
+                },
+                {
+                    "x": 114.58318,
+                    "y": 303.72252,
+                    "z": 201.2038
+                },
+                {
+                    "x": 126.0499,
+                    "y": 303.72252,
+                    "z": 201.0821
+                },
+                {
+                    "x": 126.4508,
+                    "y": 303.72252,
+                    "z": 175.4641
+                },
+                {
+                    "x": 124.4552,
+                    "y": 303.72252,
+                    "z": 170.9681
+                },
+                {
+                    "x": 110.92058,
+                    "y": 303.72252,
+                    "z": 165.3905
+                },
+                {
+                    "x": 100.73169,
+                    "y": 303.72252,
+                    "z": 163.7545
+                },
+                {
+                    "x": 87.2093,
+                    "y": 303.72252,
+                    "z": 173.3069
+                },
+                {
+                    "x": 82.5723,
+                    "y": 303.72252,
+                    "z": 174.71
+                },
+                {
+                    "x": 89.4781,
+                    "y": 303.72252,
+                    "z": 196.5595
+                },
+                {
+                    "x": 92.733,
+                    "y": 303.72252,
+                    "z": 208.2157
+                },
+                {
+                    "x": 95.3651,
+                    "y": 303.72252,
+                    "z": 207.2057
+                },
+                {
+                    "x": 97.3758,
+                    "y": 303.72252,
+                    "z": 208.7476
+                },
+                {
+                    "x": 99.9287,
+                    "y": 303.72252,
+                    "z": 209.504
+                }
+            ]
+        },
+        {
+            "name": "SpawnPoint",
+            "type": "SpawnPoint",
+            "right": {
+                "x": -0.818689,
+                "y": 0.00119376,
+                "z": -0.574237
+            },
+            "up": {
+                "x": -0.00738295,
+                "y": 0.999893,
+                "z": 0.0126045
+            },
+            "front": {
+                "x": 0.574191,
+                "y": 0.0145587,
+                "z": -0.818592
+            },
+            "position": {
+                "x": 112.39901,
+                "y": 300.04425,
+                "z": 239.8431
+            },
+            "id": "Objectives/CapturePointC/Spawners/Team1/SpawnPoint"
+        },
+        {
+            "name": "SpawnPoint2",
+            "type": "SpawnPoint",
+            "right": {
+                "x": -0.999975,
+                "y": 0,
+                "z": -0.00701612
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0.00701612,
+                "y": 0,
+                "z": -0.999975
+            },
+            "position": {
+                "x": 126.692,
+                "y": 301.91835,
+                "z": 207.4356
+            },
+            "id": "Objectives/CapturePointC/Spawners/Team1/SpawnPoint2"
+        },
+        {
+            "name": "SpawnPoint3",
+            "type": "SpawnPoint",
+            "right": {
+                "x": -0.916147,
+                "y": 0,
+                "z": 0.400845
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.400845,
+                "y": 0,
+                "z": -0.916147
+            },
+            "position": {
+                "x": 128.1268,
+                "y": 310.82091,
+                "z": 150.9752
+            },
+            "id": "Objectives/CapturePointC/Spawners/Team1/SpawnPoint3"
+        },
+        {
+            "name": "SpawnPoint4",
+            "type": "SpawnPoint",
+            "right": {
+                "x": -0.987061,
+                "y": 0,
+                "z": 0.160347
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.160347,
+                "y": 0,
+                "z": -0.987061
+            },
+            "position": {
+                "x": 175.9407,
+                "y": 305.31361,
+                "z": 222.9286
+            },
+            "id": "Objectives/CapturePointC/Spawners/Team1/SpawnPoint4"
+        },
+        {
+            "name": "SpawnPoint4",
+            "type": "SpawnPoint",
+            "right": {
+                "x": 0.310776,
+                "y": 0,
+                "z": -0.950483
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0.950483,
+                "y": 0,
+                "z": 0.310776
+            },
+            "position": {
+                "x": 71.1328,
+                "y": 309.06941,
+                "z": 235.5089
+            },
+            "id": "Objectives/CapturePointC/Spawners/Team2/SpawnPoint4"
+        },
+        {
+            "name": "SpawnPoint5",
+            "type": "SpawnPoint",
+            "right": {
+                "x": -0.614478,
+                "y": 0,
+                "z": 0.788934
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.788934,
+                "y": 0,
+                "z": -0.614478
+            },
+            "position": {
+                "x": 71.3306,
+                "y": 313.47825,
+                "z": 180.37083
+            },
+            "id": "Objectives/CapturePointC/Spawners/Team2/SpawnPoint5"
+        },
+        {
+            "name": "SpawnPoint6",
+            "type": "SpawnPoint",
+            "right": {
+                "x": -0.763267,
+                "y": 0,
+                "z": -0.646084
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0.646084,
+                "y": 0,
+                "z": -0.763267
+            },
+            "position": {
+                "x": 50.8811,
+                "y": 321.349,
+                "z": 206.4238
+            },
+            "id": "Objectives/CapturePointC/Spawners/Team2/SpawnPoint6"
+        },
+        {
+            "name": "SpawnPoint7",
+            "type": "SpawnPoint",
+            "right": {
+                "x": 0.826069,
+                "y": 0,
+                "z": 0.563569
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.563569,
+                "y": 0,
+                "z": 0.826069
+            },
+            "position": {
+                "x": 82.7708,
+                "y": 312.40101,
+                "z": 149.405
+            },
+            "id": "Objectives/CapturePointC/Spawners/Team2/SpawnPoint7"
+        },
+        {
+            "name": "CapturePointD",
+            "ObjId": 203,
+            "InfantrySpawnPoints_Team1": [
+                "Objectives/CapturePointD/Spawners/Team1/SpawnPoint",
+                "Objectives/CapturePointD/Spawners/Team1/SpawnPoint2",
+                "Objectives/CapturePointD/Spawners/Team1/SpawnPoint3",
+                "Objectives/CapturePointD/Spawners/Team1/SpawnPoint4"
+            ],
+            "InfantrySpawnPoints_Team2": [
+                "Objectives/CapturePointD/Spawners/Team2/SpawnPoint4",
+                "Objectives/CapturePointD/Spawners/Team2/SpawnPoint5",
+                "Objectives/CapturePointD/Spawners/Team2/SpawnPoint6",
+                "Objectives/CapturePointD/Spawners/Team2/SpawnPoint7"
+            ],
+            "CaptureArea": "Objectives/CapturePointD/PolygonVolumeD",
+            "type": "CapturePoint",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 268.085,
+                "y": 296.8195,
+                "z": 215.21
+            },
+            "id": "Objectives/CapturePointD",
+            "linked": [
+                "CaptureArea",
+                "InfantrySpawnPoints_Team1",
+                "InfantrySpawnPoints_Team2"
+            ]
+        },
+        {
+            "name": "PolygonVolumeD",
+            "type": "PolygonVolume",
+            "metadata/_custom_type_script": "uid://ck5uniw0pl6u8",
+            "color": [
+                0,
+                0.6,
+                0.7,
+                0.42
+            ],
+            "id": "Objectives/CapturePointD/PolygonVolumeD",
+            "height": 15,
+            "points": [
+                {
+                    "x": 279.5217,
+                    "y": 294.69651,
+                    "z": 203.34229
+                },
+                {
+                    "x": 281.908,
+                    "y": 294.69651,
+                    "z": 203.32919
+                },
+                {
+                    "x": 281.756,
+                    "y": 294.69651,
+                    "z": 193.86019
+                },
+                {
+                    "x": 255.131179,
+                    "y": 294.69651,
+                    "z": 194.94819
+                },
+                {
+                    "x": 246.63376,
+                    "y": 294.69651,
+                    "z": 194.89289
+                },
+                {
+                    "x": 244.9487,
+                    "y": 294.69651,
+                    "z": 196.42669
+                },
+                {
+                    "x": 246.0807,
+                    "y": 294.69651,
+                    "z": 226.11128
+                },
+                {
+                    "x": 255.371627,
+                    "y": 294.69651,
+                    "z": 225.82058
+                },
+                {
+                    "x": 255.391173,
+                    "y": 294.69651,
+                    "z": 228.81259
+                },
+                {
+                    "x": 279.8719,
+                    "y": 294.69651,
+                    "z": 227.65579
+                }
+            ]
+        },
+        {
+            "name": "SpawnPoint",
+            "type": "SpawnPoint",
+            "right": {
+                "x": 0.0998062,
+                "y": 0,
+                "z": 0.995007
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.995007,
+                "y": 0,
+                "z": 0.0998062
+            },
+            "position": {
+                "x": 272.07376,
+                "y": 295.74266,
+                "z": 277.2122
+            },
+            "id": "Objectives/CapturePointD/Spawners/Team1/SpawnPoint"
+        },
+        {
+            "name": "SpawnPoint2",
+            "type": "SpawnPoint",
+            "right": {
+                "x": -0.190569,
+                "y": 0,
+                "z": 0.981674
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.981674,
+                "y": 0,
+                "z": -0.190569
+            },
+            "position": {
+                "x": 281.1359,
+                "y": 297.044994,
+                "z": 248.0761
+            },
+            "id": "Objectives/CapturePointD/Spawners/Team1/SpawnPoint2"
+        },
+        {
+            "name": "SpawnPoint3",
+            "type": "SpawnPoint",
+            "right": {
+                "x": 0.988727,
+                "y": 0,
+                "z": 0.149725
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.149725,
+                "y": 0,
+                "z": 0.988727
+            },
+            "position": {
+                "x": 305.5274,
+                "y": 296.618542,
+                "z": 184.8007
+            },
+            "id": "Objectives/CapturePointD/Spawners/Team1/SpawnPoint3"
+        },
+        {
+            "name": "SpawnPoint4",
+            "type": "SpawnPoint",
+            "right": {
+                "x": 0.999876,
+                "y": 0,
+                "z": 0.0157769
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.0157769,
+                "y": 0,
+                "z": 0.999876
+            },
+            "position": {
+                "x": 293.9204,
+                "y": 316.5751,
+                "z": 121.0674
+            },
+            "id": "Objectives/CapturePointD/Spawners/Team1/SpawnPoint4"
+        },
+        {
+            "name": "SpawnPoint4",
+            "type": "SpawnPoint",
+            "right": {
+                "x": 0.0942473,
+                "y": 0,
+                "z": -0.995549
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0.995549,
+                "y": 0,
+                "z": 0.0942473
+            },
+            "position": {
+                "x": 241.5936,
+                "y": 295.19078,
+                "z": 269.9734
+            },
+            "id": "Objectives/CapturePointD/Spawners/Team2/SpawnPoint4"
+        },
+        {
+            "name": "SpawnPoint5",
+            "type": "SpawnPoint",
+            "right": {
+                "x": -0.511475,
+                "y": 0.000908448,
+                "z": -0.859297
+            },
+            "up": {
+                "x": 0.00158628,
+                "y": 0.999999,
+                "z": 0.000112985
+            },
+            "front": {
+                "x": 0.859296,
+                "y": -0.00130529,
+                "z": -0.511476
+            },
+            "position": {
+                "x": 227.0693,
+                "y": 298.73146,
+                "z": 235.4936
+            },
+            "id": "Objectives/CapturePointD/Spawners/Team2/SpawnPoint5"
+        },
+        {
+            "name": "SpawnPoint6",
+            "type": "SpawnPoint",
+            "right": {
+                "x": 0.216389,
+                "y": 0,
+                "z": -0.976308
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0.976308,
+                "y": 0,
+                "z": 0.216389
+            },
+            "position": {
+                "x": 221.2584,
+                "y": 300.34053,
+                "z": 195.323
+            },
+            "id": "Objectives/CapturePointD/Spawners/Team2/SpawnPoint6"
+        },
+        {
+            "name": "SpawnPoint7",
+            "type": "SpawnPoint",
+            "right": {
+                "x": 0.999754,
+                "y": 0,
+                "z": -0.0221463
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0.0221463,
+                "y": 0,
+                "z": 0.999754
+            },
+            "position": {
+                "x": 201.7644,
+                "y": 304.97822,
+                "z": 161.7738
+            },
+            "id": "Objectives/CapturePointD/Spawners/Team2/SpawnPoint7"
+        },
+        {
+            "name": "MannequinRotation_01",
+            "type": "MannequinRotation_01",
+            "right": {
+                "x": 0.00687689,
+                "y": 0,
+                "z": -0.999977
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0.999977,
+                "y": 0,
+                "z": 0.00687689
+            },
+            "position": {
+                "x": 407.2,
+                "y": 310.5427,
+                "z": 191.865
+            },
+            "id": "TeamSwitcher/Switch1/MannequinRotation_01"
+        },
+        {
+            "name": "InteractPoint",
+            "ObjId": 998,
+            "type": "InteractPoint",
+            "right": {
+                "x": 0.00687689,
+                "y": 0,
+                "z": -0.999977
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0.999977,
+                "y": 0,
+                "z": 0.00687689
+            },
+            "position": {
+                "x": 407.4055405055128,
+                "y": 311.54453,
+                "z": 192.27688548318952
+            },
+            "id": "TeamSwitcher/Switch1/InteractPoint"
+        },
+        {
+            "name": "MannequinRotation_01",
+            "type": "MannequinRotation_01",
+            "right": {
+                "x": -0.798960201039,
+                "y": 0,
+                "z": 0.601382398617
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.601382398617,
+                "y": 0,
+                "z": -0.798960201039
+            },
+            "position": {
+                "x": -149.974,
+                "y": 322.534,
+                "z": 34.0966
+            },
+            "id": "TeamSwitcher/Switch2/MannequinRotation_01"
+        },
+        {
+            "name": "InteractPoint",
+            "ObjId": 999,
+            "type": "InteractPoint",
+            "right": {
+                "x": -0.798961,
+                "y": 0,
+                "z": 0.601383
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.601383,
+                "y": 0,
+                "z": -0.798961
+            },
+            "position": {
+                "x": -149.792710979394,
+                "y": 323.53792,
+                "z": 33.557769948382
+            },
+            "id": "TeamSwitcher/Switch2/InteractPoint"
+        },
+        {
+            "name": "AI_Spawner - Team1",
+            "ObjId": 901,
+            "AlternateSpawns": [
+                "HQs/TEAM_1_HQ/SpawnPoint_1_1",
+                "HQs/TEAM_1_HQ/SpawnPoint_1_2",
+                "HQs/TEAM_1_HQ/SpawnPoint_1_3",
+                "HQs/TEAM_1_HQ/SpawnPoint_1_4"
+            ],
+            "type": "AI_Spawner",
+            "right": {
+                "x": -0.925693,
+                "y": 0,
+                "z": 0.378277
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.378277,
+                "y": 0,
+                "z": -0.925693
+            },
+            "position": {
+                "x": 436.989,
+                "y": 310.4144,
+                "z": 226.474
+            },
+            "id": "AI Spawns/AI_Spawner - Team1",
+            "linked": [
+                "AlternateSpawns"
+            ]
+        },
+        {
+            "name": "AI_Spawner - Team2",
+            "ObjId": 902,
+            "AlternateSpawns": [],
+            "type": "AI_Spawner",
+            "right": {
+                "x": -0.641731,
+                "y": 0,
+                "z": -0.76693
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0.76693,
+                "y": 0,
+                "z": -0.641731
+            },
+            "position": {
+                "x": -99.6303,
+                "y": 331.472,
+                "z": -83.6011
+            },
+            "id": "AI Spawns/AI_Spawner - Team2",
+            "linked": [
+                "AlternateSpawns"
+            ]
+        },
+        {
+            "name": "VehicleSpawner-Scout",
+            "VehicleType": "AH6M",
+            "P_AutoSpawnEnabled": true,
+            "P_DefaultRespawnTime": 120,
+            "type": "VehicleSpawner",
+            "right": {
+                "x": -0.821597,
+                "y": 0,
+                "z": 0.570069
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.570069,
+                "y": 0,
+                "z": -0.821597
+            },
+            "position": {
+                "x": 458.07,
+                "y": 310.6328,
+                "z": 213.462
+            },
+            "id": "Vehicles/Team1/VehicleSpawner-Scout"
+        },
+        {
+            "name": "VehicleSpawner-Bradley",
+            "VehicleType": "M2Bradley",
+            "P_AutoSpawnEnabled": true,
+            "P_DefaultRespawnTime": 120,
+            "type": "VehicleSpawner",
+            "right": {
+                "x": -0.821597,
+                "y": 0,
+                "z": 0.570069
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.570069,
+                "y": 0,
+                "z": -0.821597
+            },
+            "position": {
+                "x": 452.389,
+                "y": 310.8197,
+                "z": 196.343
+            },
+            "id": "Vehicles/Team1/VehicleSpawner-Bradley"
+        },
+        {
+            "name": "VehicleSpawner-Vector",
+            "VehicleType": "Vector",
+            "P_AutoSpawnEnabled": true,
+            "type": "VehicleSpawner",
+            "right": {
+                "x": 0.607446,
+                "y": 0,
+                "z": 0.794362
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.794362,
+                "y": 0,
+                "z": 0.607446
+            },
+            "position": {
+                "x": 448.04,
+                "y": 310.8197,
+                "z": 174.579
+            },
+            "id": "Vehicles/Team1/VehicleSpawner-Vector"
+        },
+        {
+            "name": "VehicleSpawner-Vector2",
+            "VehicleType": "Vector",
+            "P_AutoSpawnEnabled": true,
+            "type": "VehicleSpawner",
+            "right": {
+                "x": -0.744102,
+                "y": 0,
+                "z": 0.668067
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.668067,
+                "y": 0,
+                "z": -0.744102
+            },
+            "position": {
+                "x": 436.236,
+                "y": 310.7965,
+                "z": 220.109
+            },
+            "id": "Vehicles/Team1/VehicleSpawner-Vector2"
+        },
+        {
+            "name": "VehicleSpawner-Scout",
+            "VehicleType": "AH6M_Pax",
+            "P_AutoSpawnEnabled": true,
+            "P_DefaultRespawnTime": 120,
+            "type": "VehicleSpawner",
+            "right": {
+                "x": -0.914438,
+                "y": 0,
+                "z": -0.404726
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0.404726,
+                "y": 0,
+                "z": -0.914438
+            },
+            "position": {
+                "x": -153.601,
+                "y": 322.6819,
+                "z": 22.7263
+            },
+            "id": "Vehicles/Team2/VehicleSpawner-Scout"
+        },
+        {
+            "name": "VehicleSpawner-CV90",
+            "VehicleType": "CV90",
+            "P_AutoSpawnEnabled": true,
+            "P_DefaultRespawnTime": 120,
+            "type": "VehicleSpawner",
+            "right": {
+                "x": 0.971875,
+                "y": 0,
+                "z": 0.235498
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.235498,
+                "y": 0,
+                "z": 0.971875
+            },
+            "position": {
+                "x": -135.16,
+                "y": 323.428,
+                "z": -14.4333
+            },
+            "id": "Vehicles/Team2/VehicleSpawner-CV90"
+        },
+        {
+            "name": "VehicleSpawner-Flyer62",
+            "VehicleType": "Flyer60",
+            "P_AutoSpawnEnabled": true,
+            "type": "VehicleSpawner",
+            "right": {
+                "x": -0.514095,
+                "y": 0,
+                "z": -0.857732
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0.857732,
+                "y": 0,
+                "z": -0.514095
+            },
+            "position": {
+                "x": -145.426,
+                "y": 322.7543,
+                "z": 13.5505
+            },
+            "id": "Vehicles/Team2/VehicleSpawner-Flyer62"
+        },
+        {
+            "name": "VehicleSpawner-Flyer63",
+            "VehicleType": "Flyer60",
+            "P_AutoSpawnEnabled": true,
+            "type": "VehicleSpawner",
+            "right": {
+                "x": 0.99915,
+                "y": 0,
+                "z": -0.0412133
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0.0412133,
+                "y": 0,
+                "z": 0.99915
+            },
+            "position": {
+                "x": -155.252,
+                "y": 322.3629,
+                "z": 47.6977
+            },
+            "id": "Vehicles/Team2/VehicleSpawner-Flyer63"
+        },
+        {
+            "name": "OOB1",
+            "color": [
+                0.721847,
+                0.000577184,
+                0.758256,
+                0.42
+            ],
+            "type": "PolygonVolume",
+            "id": "OOB1",
+            "height": 40,
+            "points": [
+                {
+                    "x": 145.50865,
+                    "y": 319.324,
+                    "z": 128.8374
+                },
+                {
+                    "x": 157.11974,
+                    "y": 319.324,
+                    "z": 126.9853
+                },
+                {
+                    "x": 171.2836,
+                    "y": 319.324,
+                    "z": 122.7647
+                },
+                {
+                    "x": 184.9428,
+                    "y": 319.324,
+                    "z": 109.3237
+                },
+                {
+                    "x": 205.5262,
+                    "y": 319.324,
+                    "z": 110.1908
+                },
+                {
+                    "x": 222.5956,
+                    "y": 319.324,
+                    "z": 91.85332
+                },
+                {
+                    "x": 227.5547,
+                    "y": 319.324,
+                    "z": 79.8721
+                },
+                {
+                    "x": 224.2785,
+                    "y": 319.324,
+                    "z": 73.1467
+                },
+                {
+                    "x": 214.5714,
+                    "y": 319.324,
+                    "z": 69.4879
+                },
+                {
+                    "x": 208.9251,
+                    "y": 319.324,
+                    "z": 74.4796
+                },
+                {
+                    "x": 200.553,
+                    "y": 319.324,
+                    "z": 69.6438
+                },
+                {
+                    "x": 196.2341,
+                    "y": 319.324,
+                    "z": 76.0107
+                },
+                {
+                    "x": 148.28278,
+                    "y": 319.324,
+                    "z": 49.9913
+                },
+                {
+                    "x": 150.236236,
+                    "y": 319.324,
+                    "z": 46.0386
+                },
+                {
+                    "x": 139.8623,
+                    "y": 319.324,
+                    "z": 39.4394
+                },
+                {
+                    "x": 138.5208,
+                    "y": 319.324,
+                    "z": 34.818
+                },
+                {
+                    "x": 126.9998,
+                    "y": 319.324,
+                    "z": 28.5424
+                },
+                {
+                    "x": 118.3717,
+                    "y": 319.324,
+                    "z": 31.3617
+                },
+                {
+                    "x": 123.3994,
+                    "y": 319.324,
+                    "z": 45.1857
+                },
+                {
+                    "x": 124.0518,
+                    "y": 319.324,
+                    "z": 73.0731
+                },
+                {
+                    "x": 116.7352,
+                    "y": 319.324,
+                    "z": 73.2443
+                },
+                {
+                    "x": 101.1216,
+                    "y": 319.324,
+                    "z": 94.84731
+                },
+                {
+                    "x": 105.7333,
+                    "y": 319.324,
+                    "z": 112.9398
+                },
+                {
+                    "x": 119.8331,
+                    "y": 319.324,
+                    "z": 121.6807
+                },
+                {
+                    "x": 128.6165,
+                    "y": 319.324,
+                    "z": 126.436
+                },
+                {
+                    "x": 136.383,
+                    "y": 319.324,
+                    "z": 124.3218
+                }
+            ]
+        },
+        {
+            "name": "AreaTrigger",
+            "ObjId": 1301,
+            "Area": "OOB1",
+            "type": "AreaTrigger",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "id": "AreaTrigger",
+            "linked": [
+                "Area"
+            ]
+        },
+        {
+            "name": "ShedWooden_01",
+            "type": "ShedWooden_01",
+            "right": {
+                "x": -0.109318,
+                "y": 0,
+                "z": 0.994007
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.994007,
+                "y": 0,
+                "z": -0.109318
+            },
+            "position": {
+                "x": 81.2412,
+                "y": 312.278,
+                "z": 147.875
+            },
+            "id": "ShedWooden_01"
+        },
+        {
+            "name": "CrateAmmo_01_StackB",
+            "type": "CrateAmmo_01_StackB",
+            "right": {
+                "x": 0.905911,
+                "y": -0.107895,
+                "z": -0.409492
+            },
+            "up": {
+                "x": 0.0983175,
+                "y": 0.994162,
+                "z": -0.0444416
+            },
+            "front": {
+                "x": 0.411896,
+                "y": 0,
+                "z": 0.911231
+            },
+            "position": {
+                "x": 70.1978,
+                "y": 312.783,
+                "z": 177.639
+            },
+            "id": "CrateAmmo_01_StackB"
+        },
+        {
+            "name": "CrateAmmo_01_StackA_B",
+            "type": "CrateAmmo_01_StackA_B",
+            "right": {
+                "x": 0.872104,
+                "y": -0.100692,
+                "z": -0.478849
+            },
+            "up": {
+                "x": 0.0882622,
+                "y": 0.994918,
+                "z": -0.0484624
+            },
+            "front": {
+                "x": 0.481295,
+                "y": 0,
+                "z": 0.876559
+            },
+            "position": {
+                "x": 70.3885,
+                "y": 314.663,
+                "z": 177.425
+            },
+            "id": "CrateAmmo_01_StackA_B"
+        },
+        {
+            "name": "OakBur_01_L",
+            "type": "OakBur_01_L",
+            "right": {
+                "x": -0.608069,
+                "y": 0,
+                "z": 0.793884
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.793884,
+                "y": 0,
+                "z": -0.608069
+            },
+            "position": {
+                "x": 109.541,
+                "y": 305.098,
+                "z": 212.756
+            },
+            "id": "OakBur_01_L"
+        },
+        {
+            "name": "OakBur_01_L2",
+            "type": "OakBur_01_L",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 130.883,
+                "y": 306.519,
+                "z": 195.045
+            },
+            "id": "OakBur_01_L2"
+        },
+        {
+            "name": "OakBur_01_L3",
+            "type": "OakBur_01_L",
+            "right": {
+                "x": 0.544668,
+                "y": 0,
+                "z": -0.838652
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0.838652,
+                "y": 0,
+                "z": 0.544668
+            },
+            "position": {
+                "x": 128.764,
+                "y": 307.945,
+                "z": 174.947
+            },
+            "id": "OakBur_01_L3"
+        },
+        {
+            "name": "OakBur_01_L4",
+            "type": "OakBur_01_L",
+            "right": {
+                "x": 0.207143,
+                "y": 0,
+                "z": 0.978311
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.978311,
+                "y": 0,
+                "z": 0.207143
+            },
+            "position": {
+                "x": 119.16,
+                "y": 310.772,
+                "z": 149.039
+            },
+            "id": "OakBur_01_L4"
+        },
+        {
+            "name": "PineLoblolly_01_M5",
+            "type": "PineLoblolly_01_M",
+            "right": {
+                "x": -0.694608,
+                "y": 0,
+                "z": 0.719388
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.719388,
+                "y": 0,
+                "z": -0.694608
+            },
+            "position": {
+                "x": 97.1222,
+                "y": 309.197,
+                "z": 166.73
+            },
+            "id": "PineLoblolly_01_M5"
+        },
+        {
+            "name": "PineLoblolly_01_M6",
+            "type": "PineLoblolly_01_M",
+            "right": {
+                "x": 0.854876,
+                "y": 0,
+                "z": 0.518833
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.518833,
+                "y": 0,
+                "z": 0.854876
+            },
+            "position": {
+                "x": 129.035,
+                "y": 307.548,
+                "z": 184.083
+            },
+            "id": "PineLoblolly_01_M6"
+        },
+        {
+            "name": "PineLoblolly_01_M7",
+            "type": "PineLoblolly_01_M",
+            "right": {
+                "x": -0.694608,
+                "y": 0,
+                "z": 0.719388
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.719388,
+                "y": 0,
+                "z": -0.694608
+            },
+            "position": {
+                "x": 133.319,
+                "y": 302,
+                "z": 207.29
+            },
+            "id": "PineLoblolly_01_M7"
+        },
+        {
+            "name": "OakBur_01_L5",
+            "type": "OakBur_01_L",
+            "right": {
+                "x": 0.911396,
+                "y": 0,
+                "z": -0.41153
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0.41153,
+                "y": 0,
+                "z": 0.911396
+            },
+            "position": {
+                "x": 82.1369,
+                "y": 311.938,
+                "z": 157.668
+            },
+            "id": "OakBur_01_L5"
+        },
+        {
+            "name": "PineLoblolly_01_M8",
+            "type": "PineLoblolly_01_M",
+            "right": {
+                "x": -0.954569,
+                "y": 0,
+                "z": 0.297992
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.297992,
+                "y": 0,
+                "z": -0.954569
+            },
+            "position": {
+                "x": 118.158,
+                "y": 305.646,
+                "z": 201.624
+            },
+            "id": "PineLoblolly_01_M8"
+        },
+        {
+            "name": "PineLoblolly_01_S",
+            "type": "PineLoblolly_01_S",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 69.2262,
+                "y": 309.417,
+                "z": 232.119
+            },
+            "id": "PineLoblolly_01_S"
+        },
+        {
+            "name": "PineLoblolly_01_S2",
+            "type": "PineLoblolly_01_S",
+            "right": {
+                "x": -0.792385,
+                "y": 0,
+                "z": -0.610021
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0.610021,
+                "y": 0,
+                "z": -0.792385
+            },
+            "position": {
+                "x": 69.4236,
+                "y": 308.492,
+                "z": 234.647
+            },
+            "id": "PineLoblolly_01_S2"
+        },
+        {
+            "name": "PineLoblolly_01_S3",
+            "type": "PineLoblolly_01_S",
+            "right": {
+                "x": -0.691173,
+                "y": 0,
+                "z": 0.72269
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.72269,
+                "y": 0,
+                "z": -0.691173
+            },
+            "position": {
+                "x": 70.8364,
+                "y": 307.553,
+                "z": 239.62
+            },
+            "id": "PineLoblolly_01_S3"
+        },
+        {
+            "name": "PineLoblolly_01_S4",
+            "type": "PineLoblolly_01_S",
+            "right": {
+                "x": -0.825429,
+                "y": 0,
+                "z": -0.564506
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0.564506,
+                "y": 0,
+                "z": -0.825429
+            },
+            "position": {
+                "x": 74.1429,
+                "y": 306.913,
+                "z": 240.467
+            },
+            "id": "PineLoblolly_01_S4"
+        },
+        {
+            "name": "OakBur_01_L6",
+            "type": "OakBur_01_L",
+            "right": {
+                "x": 0.665217,
+                "y": 0,
+                "z": 0.74665
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.74665,
+                "y": 0,
+                "z": 0.665217
+            },
+            "position": {
+                "x": 53.6526,
+                "y": 321.111,
+                "z": 206.369
+            },
+            "id": "OakBur_01_L6"
+        },
+        {
+            "name": "PineLoblolly_01_M10",
+            "type": "PineLoblolly_01_M",
+            "right": {
+                "x": -0.694608,
+                "y": 0,
+                "z": 0.719388
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.719388,
+                "y": 0,
+                "z": -0.694608
+            },
+            "position": {
+                "x": 120.825,
+                "y": 300.841,
+                "z": 215.812
+            },
+            "id": "PineLoblolly_01_M10"
+        },
+        {
+            "name": "OakBur_01_L9",
+            "type": "OakBur_01_L",
+            "right": {
+                "x": 0.902713,
+                "y": 0,
+                "z": 0.430243
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.430243,
+                "y": 0,
+                "z": 0.902713
+            },
+            "position": {
+                "x": 91.2836,
+                "y": 308.466,
+                "z": 209.993
+            },
+            "id": "OakBur_01_L9"
+        },
+        {
+            "name": "WreckTank_Abra01_All",
+            "type": "WreckTank_Abra01_All",
+            "right": {
+                "x": 0.552824,
+                "y": -7.45058e-09,
+                "z": -0.833298
+            },
+            "up": {
+                "x": 0.121155,
+                "y": 0.989374,
+                "z": 0.0803764
+            },
+            "front": {
+                "x": 0.824443,
+                "y": -0.145392,
+                "z": 0.54695
+            },
+            "position": {
+                "x": 95.4813,
+                "y": 308.594,
+                "z": 174.186
+            },
+            "id": "WreckTank_Abra01_All"
+        },
+        {
+            "name": "WreckTruck_01_Canopy_1",
+            "type": "WreckTruck_01_Canopy_1",
+            "right": {
+                "x": -0.507238,
+                "y": -2.79397e-09,
+                "z": -0.861806
+            },
+            "up": {
+                "x": -0.0524168,
+                "y": 0.998149,
+                "z": 0.0308512
+            },
+            "front": {
+                "x": 0.860211,
+                "y": 0.0608221,
+                "z": -0.506298
+            },
+            "position": {
+                "x": 119.716,
+                "y": 308.726,
+                "z": 169.554
+            },
+            "id": "WreckTruck_01_Canopy_1"
+        },
+        {
+            "name": "SandBags_01_256x180",
+            "type": "SandBags_01_256x180",
+            "right": {
+                "x": 0.999739,
+                "y": 0,
+                "z": 0.0228269
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.0228269,
+                "y": 0,
+                "z": 0.999739
+            },
+            "position": {
+                "x": 113.486,
+                "y": 308.331,
+                "z": 179.009
+            },
+            "id": "SandBags_01_256x180"
+        },
+        {
+            "name": "SandBags_01_256x181",
+            "type": "SandBags_01_256x180",
+            "right": {
+                "x": 0.999739,
+                "y": 0,
+                "z": 0.0228269
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.0228269,
+                "y": 0,
+                "z": 0.999739
+            },
+            "position": {
+                "x": 110.963,
+                "y": 308.331,
+                "z": 178.951
+            },
+            "id": "SandBags_01_256x181"
+        },
+        {
+            "name": "SandBags_01_256x182",
+            "type": "SandBags_01_256x180",
+            "right": {
+                "x": -0.0715323,
+                "y": 0,
+                "z": 0.997438
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.997438,
+                "y": 0,
+                "z": -0.0715323
+            },
+            "position": {
+                "x": 110.701,
+                "y": 308.331,
+                "z": 178.301
+            },
+            "id": "SandBags_01_256x182"
+        },
+        {
+            "name": "SandBags_01_256x183",
+            "type": "SandBags_01_256x180",
+            "right": {
+                "x": 0.999739,
+                "y": 0,
+                "z": 0.0228269
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.0228269,
+                "y": 0,
+                "z": 0.999739
+            },
+            "position": {
+                "x": 117.705,
+                "y": 308.033,
+                "z": 189.623
+            },
+            "id": "SandBags_01_256x183"
+        },
+        {
+            "name": "SandBags_01_256x184",
+            "type": "SandBags_01_256x180",
+            "right": {
+                "x": 0.999739,
+                "y": 0,
+                "z": 0.0228269
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.0228269,
+                "y": 0,
+                "z": 0.999739
+            },
+            "position": {
+                "x": 115.168,
+                "y": 308.033,
+                "z": 189.565
+            },
+            "id": "SandBags_01_256x184"
+        },
+        {
+            "name": "SandBags_01_256x185",
+            "type": "SandBags_01_256x180",
+            "right": {
+                "x": 0.999739,
+                "y": 0,
+                "z": 0.0228269
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.0228269,
+                "y": 0,
+                "z": 0.999739
+            },
+            "position": {
+                "x": 112.608,
+                "y": 308.033,
+                "z": 189.507
+            },
+            "id": "SandBags_01_256x185"
+        },
+        {
+            "name": "SandBags_01_256x186",
+            "type": "SandBags_01_256x180",
+            "right": {
+                "x": 0.999739,
+                "y": 0,
+                "z": 0.0228269
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.0228269,
+                "y": 0,
+                "z": 0.999739
+            },
+            "position": {
+                "x": 110.159,
+                "y": 308.033,
+                "z": 189.451
+            },
+            "id": "SandBags_01_256x186"
+        },
+        {
+            "name": "SandBags_01_256x187",
+            "type": "SandBags_01_256x180",
+            "right": {
+                "x": -0.00429352,
+                "y": 0,
+                "z": 0.999991
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.999991,
+                "y": 0,
+                "z": -0.00429352
+            },
+            "position": {
+                "x": 110.21,
+                "y": 308.026,
+                "z": 189.449
+            },
+            "id": "SandBags_01_256x187"
+        },
+        {
+            "name": "SandBags_01_256x188",
+            "type": "SandBags_01_256x180",
+            "right": {
+                "x": -0.00429352,
+                "y": 0,
+                "z": 0.999991
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.999991,
+                "y": 0,
+                "z": -0.00429352
+            },
+            "position": {
+                "x": 110.2,
+                "y": 308.026,
+                "z": 191.876
+            },
+            "id": "SandBags_01_256x188"
+        },
+        {
+            "name": "SandBags_01_C45_a_DDPF",
+            "type": "SandBags_01_C45_a_DDPF",
+            "right": {
+                "x": 0.94798,
+                "y": 0,
+                "z": 0.318331
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.318331,
+                "y": 0,
+                "z": 0.94798
+            },
+            "position": {
+                "x": 99.2277,
+                "y": 309.162,
+                "z": 208.018
+            },
+            "id": "SandBags_01_C45_a_DDPF"
+        },
+        {
+            "name": "SandBags_01_C45_a_DDPF2",
+            "type": "SandBags_01_C45_a_DDPF",
+            "right": {
+                "x": 0.476913,
+                "y": 0,
+                "z": 0.87895
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.87895,
+                "y": 0,
+                "z": 0.476913
+            },
+            "position": {
+                "x": 95.4524,
+                "y": 309.162,
+                "z": 205.861
+            },
+            "id": "SandBags_01_C45_a_DDPF2"
+        },
+        {
+            "name": "SandBagsEnd_01_192x120",
+            "type": "SandBagsEnd_01_192x120",
+            "right": {
+                "x": -0.936427,
+                "y": 0,
+                "z": 0.350861
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.350861,
+                "y": 0,
+                "z": -0.936427
+            },
+            "position": {
+                "x": 98.0766,
+                "y": 308.027,
+                "z": 197.961
+            },
+            "id": "SandBagsEnd_01_192x120"
+        },
+        {
+            "name": "SandBags_01_256x60",
+            "type": "SandBags_01_256x60",
+            "right": {
+                "x": 0.994895,
+                "y": 0,
+                "z": 0.100917
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.100917,
+                "y": 0,
+                "z": 0.994895
+            },
+            "position": {
+                "x": 101.716,
+                "y": 309.571,
+                "z": 181.015
+            },
+            "id": "SandBags_01_256x60"
+        },
+        {
+            "name": "SandBags_01_256x61",
+            "type": "SandBags_01_256x60",
+            "right": {
+                "x": 0.994895,
+                "y": 0,
+                "z": 0.100917
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.100917,
+                "y": 0,
+                "z": 0.994895
+            },
+            "position": {
+                "x": 100.634,
+                "y": 309.547,
+                "z": 191.924
+            },
+            "id": "SandBags_01_256x61"
+        },
+        {
+            "name": "SandBags_01_256x189",
+            "type": "SandBags_01_256x180",
+            "right": {
+                "x": -0.0715323,
+                "y": 0,
+                "z": 0.997438
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.997438,
+                "y": 0,
+                "z": -0.0715323
+            },
+            "position": {
+                "x": 110.561,
+                "y": 308.331,
+                "z": 180.267
+            },
+            "id": "SandBags_01_256x189"
+        },
+        {
+            "name": "CrateAmmo_01_StackC",
+            "type": "CrateAmmo_01_StackC",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 99.9288,
+                "y": 307.781,
+                "z": 202.891
+            },
+            "id": "CrateAmmo_01_StackC"
+        },
+        {
+            "name": "WeaponCase_Sniper_01",
+            "type": "WeaponCase_Sniper_01",
+            "right": {
+                "x": -0.00164904,
+                "y": 0.913796,
+                "z": -0.40617
+            },
+            "up": {
+                "x": 0.00410901,
+                "y": 0.406173,
+                "z": 0.913787
+            },
+            "front": {
+                "x": 0.99999,
+                "y": -0.000162081,
+                "z": -0.00442458
+            },
+            "position": {
+                "x": 99.8391,
+                "y": 308.173,
+                "z": 203.793
+            },
+            "id": "WeaponCase_Sniper_01"
+        },
+        {
+            "name": "WeaponCase_AR_01",
+            "type": "WeaponCase_AR_01",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 99.2965,
+                "y": 309.588,
+                "z": 202.71
+            },
+            "id": "WeaponCase_AR_01"
+        },
+        {
+            "name": "WeaponCase_AR_02",
+            "type": "WeaponCase_AR_01",
+            "right": {
+                "x": 0.876827,
+                "y": 0,
+                "z": -0.480805
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0.480805,
+                "y": 0,
+                "z": 0.876827
+            },
+            "position": {
+                "x": 100.406,
+                "y": 309.588,
+                "z": 202.73
+            },
+            "id": "WeaponCase_AR_02"
+        },
+        {
+            "name": "WeaponCasesPack_02",
+            "type": "WeaponCasesPack_02",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 0.998566,
+                "z": 0.0535385
+            },
+            "front": {
+                "x": 0,
+                "y": -0.0535385,
+                "z": 0.998566
+            },
+            "position": {
+                "x": 116.039,
+                "y": 307.616,
+                "z": 181.813
+            },
+            "id": "WeaponCasesPack_02"
+        },
+        {
+            "name": "WeaponCasesPack_03",
+            "type": "WeaponCasesPack_03",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 117.281,
+                "y": 307.615,
+                "z": 181.691
+            },
+            "id": "WeaponCasesPack_03"
+        }
+    ],
+    "Static": [
+        {
+            "name": "MP_Contaminated_Terrain",
+            "metadata/_edit_lock_": true,
+            "type": "MP_Contaminated_Terrain",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "id": "Static/MP_Contaminated_Terrain"
+        },
+        {
+            "name": "MP_Contaminated_Assets",
+            "metadata/_edit_lock_": true,
+            "type": "MP_Contaminated_Assets",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "id": "Static/MP_Contaminated_Assets"
+        }
+    ]
+}
